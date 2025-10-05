@@ -1,0 +1,29 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * futura-pt:
+ *   - http://typekit.com/eulas/00000000000000007758da2b
+ *   - http://typekit.com/eulas/000000000000000077586b5e
+ *
+ * © 2009-2025 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2025-07-08 09:56:42 UTC"}*/
+
+@import url("../WehG5TRzrLyr.net/p_s%3D1%26k%3Dvme5ecb%26ht%3Dtk%26f%3D10879.10886%26a%3D1363697%26app%3Dtypekit%26e%3Dcss.css");
+
+@font-face {
+font-family:"futura-pt";
+src:url("https://1hwkWbgOHj8z.net/af/db8d0b/00000000000000007758da2b/31/l?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n5&v=3") format("woff2"),url("https://1hwkWbgOHj8z.net/af/db8d0b/00000000000000007758da2b/31/d?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n5&v=3") format("woff"),url("https://1hwkWbgOHj8z.net/af/db8d0b/00000000000000007758da2b/31/a?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n5&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt";
+src:url("https://1hwkWbgOHj8z.net/af/9c3000/000000000000000077586b5e/31/l?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n3&v=3") format("woff2"),url("https://1hwkWbgOHj8z.net/af/9c3000/000000000000000077586b5e/31/d?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n3&v=3") format("woff"),url("https://1hwkWbgOHj8z.net/af/9c3000/000000000000000077586b5e/31/a?primer=fec6d814886e98eb346e386c415c81e6c83d3dc032bb7461fa047a899eb44338&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+.tk-futura-pt { font-family: "futura-pt",sans-serif; }
